@@ -1,0 +1,92 @@
+Complete Guide: How to Get Every Tier 2 API Token
+This tutorial will walk you through getting all 4 API tokens needed to unlock the full power of Subenum. All of them are 100% free.
+📋 Before You Start
+First, make sure your .env file is ready. It should be located at ~/.config/subenum/.env (if you used the installer) or in your project root.
+bash
+1
+It should look like this:
+env
+1234
+We will fill in each line one by one.
+1️⃣ VirusTotal API Key
+What it does: The most comprehensive passive DNS database in the world. Finds thousands of historical subdomains.
+Step-by-Step:
+Go to virustotal.com
+Click "Sign in" in the top right corner
+Click "Sign up" and create a free account (use your email or Google/GitHub)
+After logging in, click your profile picture (top right)
+Click "API key" from the dropdown menu
+You'll see your API key displayed (it looks like a long string of letters and numbers)
+Copy the entire key
+Open your .env file and paste it:
+env
+1
+Rate Limit: 4 requests per minute (Subenum handles this automatically)
+2️⃣ AlienVault OTX API Key
+What it does: Community-driven threat intelligence platform. Excellent for finding subdomains associated with malware, phishing, or historical DNS records.
+Step-by-Step:
+Go to otx.alienvault.com
+Click "Sign Up" in the top right corner
+Create a free account (email verification required)
+After logging in, click your profile picture (top right)
+Click "Settings"
+Scroll down to the "API Key" section
+Click "Generate Key" (if you don't have one yet)
+Copy the key (it's a long alphanumeric string)
+Open your .env file and paste it:
+env
+1
+Rate Limit: Very generous, no strict limits for normal usage
+3️⃣ URLScan.io API Key
+What it does: Finds subdomains that have been actively scanned by the community recently. Great for discovering modern, actively-used subdomains.
+Step-by-Step:
+Go to urlscan.io
+Click "Sign Up" in the top right corner
+Create a free account
+After logging in, click your profile picture (top right)
+Click "Settings"
+Scroll down to the "API Key" section
+You'll see your API key displayed
+Copy the key
+Open your .env file and paste it:
+env
+1
+Rate Limit: 100 searches per hour on the free tier
+4️⃣ GitHub Personal Access Token
+What it does: Searches public GitHub repositories for leaked subdomains in code, config files, and documentation. Finds internal/staging subdomains that DNS databases never see.
+Step-by-Step:
+Go to github.com and log in (or create a free account)
+Click your profile picture (top right)
+Click "Settings"
+Scroll down the left sidebar to "Developer settings" (very bottom)
+Click "Personal access tokens" → "Tokens (classic)"
+Click "Generate new token" → "Generate new token (classic)"
+Fill in the form:
+Note: Subenum (or any name you want)
+Expiration: Choose 90 days or No expiration (your choice)
+Select scopes: ⚠️ DO NOT CHECK ANY BOXES ⚠️
+Leave all permissions unchecked (we only need public read access, which is default)
+Scroll to the bottom and click "Generate token"
+IMPORTANT: GitHub will show you the token only once. It starts with ghp_
+Copy it immediately (you can't see it again)
+Open your .env file and paste it:
+env
+1
+Rate Limit: 30 search requests per minute (authenticated)
+✅ Verify Everything Works
+After adding all 4 keys, save your .env file and test:
+bash
+1
+You should see in the banner:
+text
+1
+If you see all 4 sources listed, congratulations! You've successfully unlocked the full power of Subenum.
+🔒 Security Best Practices
+Never commit your .env file to GitHub. Add it to .gitignore:
+bash
+1
+Use disposable emails. For bug bounty hunting, consider using temporary email services (like ProtonMail aliases) to create these accounts.
+Rotate tokens periodically. Especially the GitHub token, which has access to your account.
+If you accidentally leak a token:
+GitHub: Go to Settings → Developer settings → Personal access tokens → Delete the compromised token
+VirusTotal/AlienVault/URLScan: Regenerate the key from your account settings

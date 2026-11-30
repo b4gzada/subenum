@@ -1,0 +1,17 @@
+# Security & Privacy
+*.env
+*.key
+*.pem
+credentials.txt
+
+# Tool Outputs & Dependencies
+wordlists/
+reports/
+output/
+venv/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db

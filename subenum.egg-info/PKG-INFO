@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: subenum
+Version: 1.0.0
+Summary: Advanced, stealth-first subdomain enumeration tool
+Author: bagzada
+Requires-Python: >=3.10
+Requires-Dist: typer[all]>=0.12.0
+Requires-Dist: aiohttp>=3.9.1
+Requires-Dist: rich>=13.0.0
+Requires-Dist: python-dotenv>=1.0.0
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
