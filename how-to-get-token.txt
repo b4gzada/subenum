@@ -2,11 +2,15 @@ Complete Guide: How to Get Every Tier 2 API Token
 This tutorial will walk you through getting all 4 API tokens needed to unlock the full power of Subenum. All of them are 100% free.
 📋 Before You Start
 First, make sure your .env file is ready. It should be located at ~/.config/subenum/.env (if you used the installer) or in your project root.
-bash
-1
 It should look like this:
 env
-1234
+{
+# Subenum API Keys
+VIRUSTOTAL_API_KEY=
+ALIENVAULT_API_KEY=
+URLSCAN_API_KEY=
+GITHUB_TOKEN=
+}
 We will fill in each line one by one.
 1️⃣ VirusTotal API Key
 What it does: The most comprehensive passive DNS database in the world. Finds thousands of historical subdomains.
