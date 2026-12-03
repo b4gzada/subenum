@@ -23,8 +23,9 @@ Click "API key" from the dropdown menu
 You'll see your API key displayed (it looks like a long string of letters and numbers)
 Copy the entire key
 Open your .env file and paste it:
-env
-1
+
+
+
 Rate Limit: 4 requests per minute (Subenum handles this automatically)
 2️⃣ AlienVault OTX API Key
 What it does: Community-driven threat intelligence platform. Excellent for finding subdomains associated with malware, phishing, or historical DNS records.
@@ -38,9 +39,10 @@ Scroll down to the "API Key" section
 Click "Generate Key" (if you don't have one yet)
 Copy the key (it's a long alphanumeric string)
 Open your .env file and paste it:
-env
-1
+
 Rate Limit: Very generous, no strict limits for normal usage
+
+
 3️⃣ URLScan.io API Key
 What it does: Finds subdomains that have been actively scanned by the community recently. Great for discovering modern, actively-used subdomains.
 Step-by-Step:
@@ -53,9 +55,10 @@ Scroll down to the "API Key" section
 You'll see your API key displayed
 Copy the key
 Open your .env file and paste it:
-env
-1
+
+
 Rate Limit: 100 searches per hour on the free tier
+
 4️⃣ GitHub Personal Access Token
 What it does: Searches public GitHub repositories for leaked subdomains in code, config files, and documentation. Finds internal/staging subdomains that DNS databases never see.
 Step-by-Step:
@@ -74,21 +77,18 @@ Scroll to the bottom and click "Generate token"
 IMPORTANT: GitHub will show you the token only once. It starts with ghp_
 Copy it immediately (you can't see it again)
 Open your .env file and paste it:
-env
-1
+
+
 Rate Limit: 30 search requests per minute (authenticated)
 ✅ Verify Everything Works
 After adding all 4 keys, save your .env file and test:
-bash
-1
-You should see in the banner:
-text
-1
+
+
 If you see all 4 sources listed, congratulations! You've successfully unlocked the full power of Subenum.
 🔒 Security Best Practices
 Never commit your .env file to GitHub. Add it to .gitignore:
-bash
-1
+
+
 Use disposable emails. For bug bounty hunting, consider using temporary email services (like ProtonMail aliases) to create these accounts.
 Rotate tokens periodically. Especially the GitHub token, which has access to your account.
 If you accidentally leak a token:
